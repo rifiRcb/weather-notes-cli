@@ -1,0 +1,32 @@
+[
+  {
+    "city": "Paris",
+    "temperature": 18,
+    "comment": "Temps doux"
+  },
+  {
+    "city": "Marseille",
+    "temperature": 29,
+    "comment": "Très ensoleillé"
+  },
+  {
+    "city": "Lille",
+    "temperature": 14,
+    "comment": "Un peu frais"
+  },
+  {
+    "city": "Zagora",
+    "temperature": 47.0,
+    "comment": "Très chaud"
+  },
+  {
+    "city": "Tazarine",
+    "temperature": 1.0,
+    "comment": "Foid"
+  },
+  {
+    "city": "TA",
+    "temperature": 22.0,
+    "comment": "Doux"
+  }
+]
