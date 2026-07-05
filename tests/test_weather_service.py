@@ -32,11 +32,11 @@ def test_get_average_temperature_returns_zero_for_empty_list():
 def test_get_hot_cities():
     notes = [
         {"city": "Paris", "temperature": 20, "comment": "Doux"},
-        {"city": "Lyon", "temperature": 30, "comment": "Chaud"},
+        {"city": "Lile", "temperature": 30, "comment": "Chaud"},
     ]
     hot_cities=get_hot_cities(notes)
     assert len(hot_cities) == 1
-    assert hot_cities[0] == "Lyon"
+    assert hot_cities[0] == "Lile"
 
 def test_find_note_by_city():
     notes = [
