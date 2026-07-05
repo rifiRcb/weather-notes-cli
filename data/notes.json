@@ -28,5 +28,10 @@
     "city": "TA",
     "temperature": 22.0,
     "comment": "Doux"
+  },
+  {
+    "city": "Nador",
+    "temperature": 20.0,
+    "comment": "Tres chaud"
   }
 ]
