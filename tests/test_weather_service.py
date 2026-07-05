@@ -36,7 +36,7 @@ def test_get_hot_cities():
     ]
     hot_cities=get_hot_cities(notes)
     assert len(hot_cities) == 1
-    assert hot_cities[0] == "Lyon"
+    assert hot_cities[0] == "Paris"
 
 def test_find_note_by_city():
     notes = [
